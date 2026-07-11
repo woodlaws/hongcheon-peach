@@ -8,5 +8,5 @@
 - 고객 후기와 자주 묻는 질문
 - 주문 안내
 
-사이트: https://YOUR-VERCEL-DOMAIN.vercel.app/
+사이트: https://hongcheon-peach.vercel.app/
 
